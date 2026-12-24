@@ -1,235 +1,56 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#ffffff" />
-    <meta name="description" content="Big ideas start small. Webster Robotics & AI helps schools create hands-on robotics labs and joyful STEM learning experiences for Classes 3 to 8." />
-    <title>Webster Robotics & AI | Little minds. Big possibilities.</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/src/style.css" />
-    <script type="module" src="/src/main.js"></script>
+    <!-- site:head -->
+    <meta name="description" content="Hands-on robotics, STEM, and creative coding labs for Classes 3–8. Discover how Webster can help your school make room for curious minds." />
+    <title>Webster Robotics & AI | Small hands. Big ideas.</title>
+    <link rel="stylesheet" href="/src/home.css" />
+    <script type="module" src="/src/home.js"></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <defs>
-        <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" /></symbol>
-        <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12" /></symbol>
-        <symbol id="icon-spark" viewBox="0 0 24 24"><path d="m12 2 2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8L12 2Z" /></symbol>
-        <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" /></symbol>
-        <symbol id="icon-box" viewBox="0 0 32 32"><path d="m16 3 12 7v13l-12 7-12-7V10l12-7Zm0 13v14M4 10l12 6 12-6M10 6l12 7v6" /></symbol>
-        <symbol id="icon-bulb" viewBox="0 0 32 32"><path d="M11 24h10m-9 4h8M10 20c0-4-4-5-4-11a10 10 0 0 1 20 0c0 6-4 7-4 11l-1 1H11l-1-1Zm6-15v5m-4-2 4 3 4-3" transform="translate(0 2)" /></symbol>
-        <symbol id="icon-people" viewBox="0 0 32 32"><circle cx="12" cy="10" r="5" /><path d="M3 28v-4a9 9 0 0 1 18 0v4M23 5a5 5 0 0 1 0 10m2 3a8 8 0 0 1 4 7v3" /></symbol>
-        <symbol id="project-circuit" viewBox="0 0 260 170">
-          <path d="M43 127h41V90m92 0v37h40" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round" />
-          <rect x="28" y="112" width="31" height="32" rx="8" fill="#a9c5ff" stroke="#111827" stroke-width="3" />
-          <path d="M37 121h12m-6-6v12" stroke="#111827" stroke-width="2.5" />
-          <rect x="202" y="115" width="27" height="27" rx="7" fill="#a9c5ff" stroke="#111827" stroke-width="3" />
-          <path d="M210 128h11" stroke="#111827" stroke-width="2.5" />
-          <path d="M111 108c0-14-20-20-20-44a39 39 0 0 1 78 0c0 24-20 30-20 44Z" fill="#ffffff" stroke="#111827" stroke-width="3" />
-          <path d="m120 73 10 12 10-12m-10 12v23" fill="none" stroke="#174ee7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-          <rect x="110" y="108" width="40" height="12" rx="4" fill="#174ee7" stroke="#111827" stroke-width="3" />
-          <path d="M117 126h26m-20 7h14M130 7V0m-53 28-9-8m115 8 9-8M75 64H61m138 0h-14" stroke="#111827" stroke-width="3" stroke-linecap="round" />
-          <path d="m208 42 3 7 8 3-8 3-3 7-3-7-7-3 7-3Z" fill="#174ee7" />
-        </symbol>
-        <symbol id="project-rover" viewBox="0 0 260 170">
-          <ellipse cx="131" cy="150" rx="91" ry="8" fill="#cbd5e1" />
-          <path d="m67 87 85-16 51 24-87 20Z" fill="#ffffff" stroke="#111827" stroke-width="3" stroke-linejoin="round" />
-          <path d="m67 87 49 28v24l-49-27Zm49 28 87-20v26l-87 18Z" fill="#a9c5ff" stroke="#111827" stroke-width="3" stroke-linejoin="round" />
-          <rect x="104" y="45" width="58" height="43" rx="12" fill="#ffffff" stroke="#111827" stroke-width="3" transform="rotate(-9 133 66)" />
-          <rect x="113" y="54" width="40" height="20" rx="8" fill="#111827" transform="rotate(-9 133 66)" />
-          <circle cx="123" cy="64" r="3" fill="#ffffff" /><circle cx="143" cy="61" r="3" fill="#ffffff" />
-          <path d="m131 41-3-13" stroke="#111827" stroke-width="3" /><circle cx="127" cy="24" r="5" fill="#174ee7" />
-          <ellipse cx="83" cy="125" rx="14" ry="19" fill="#111827" transform="rotate(-20 83 125)" /><ellipse cx="83" cy="125" rx="5" ry="8" fill="#174ee7" transform="rotate(-20 83 125)" />
-          <ellipse cx="144" cy="137" rx="14" ry="19" fill="#111827" transform="rotate(12 144 137)" /><ellipse cx="144" cy="137" rx="5" ry="8" fill="#174ee7" transform="rotate(12 144 137)" />
-          <ellipse cx="190" cy="125" rx="12" ry="17" fill="#111827" transform="rotate(12 190 125)" /><ellipse cx="190" cy="125" rx="4" ry="7" fill="#174ee7" transform="rotate(12 190 125)" />
-          <path d="m51 69-11-3m18-8-6-9m128-16 5-9m5 20 12-3" stroke="#174ee7" stroke-width="3" stroke-linecap="round" />
-        </symbol>
-        <symbol id="project-code" viewBox="0 0 260 170">
-          <rect x="44" y="18" width="173" height="123" rx="12" fill="#ffffff" stroke="#111827" stroke-width="3" />
-          <path d="M44 43h173" stroke="#111827" stroke-width="3" /><circle cx="57" cy="31" r="3" fill="#174ee7" /><circle cx="68" cy="31" r="3" fill="#6b7280" /><circle cx="79" cy="31" r="3" fill="#a9c5ff" />
-          <path d="M70 60h63v17H79v10h77v17H89v11h50" fill="none" stroke="#174ee7" stroke-width="12" stroke-linejoin="round" />
-          <path d="m178 67-10 10 10 10m15-20 10 10-10 10" fill="none" stroke="#111827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-          <path d="m131 147 12 8h-25l11-8" fill="#111827" /><path d="M98 156h64" stroke="#111827" stroke-width="4" stroke-linecap="round" />
-          <path d="m33 95 3 8 8 3-8 3-3 8-3-8-8-3 8-3Zm192-44 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#174ee7" />
-        </symbol>
-      </defs>
-    </svg>
-
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#" aria-label="Webster Robotics and AI home">
-          <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
-          <span class="brand-word">webster<span class="brand-dot">.</span><small>ROBOTICS & AI</small></span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
-        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-          <a href="#our-labs">Our labs</a>
-          <a href="#programs">Learning journey</a>
-          <a href="#our-approach">Our approach</a>
-          <a href="#faq">FAQs</a>
-          <button class="button button-small button-dark nav-cta" data-open-planner>Let's build a lab <svg><use href="#icon-arrow-up" /></svg></button>
-        </nav>
-      </div>
-    </header>
-
-    <main id="main">
-      <section class="hero container" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="status-dot"></span> BIG IDEAS START SMALL</div>
-          <h1 id="hero-title">Little minds.<br />Big <span class="possibilities">possibilities.<svg viewBox="0 0 480 24" preserveAspectRatio="none" aria-hidden="true"><path d="M5 17C123 0 328 0 474 12M43 22C211 10 357 11 440 18" /></svg></span></h1>
-          <p>Today's curious kids. Tomorrow's problem-solvers.<br class="desktop-break" /> We bring hands-on robotics labs to schools, turning<br class="desktop-break" /> “what if?” into “look what I made!”</p>
-          <div class="hero-actions">
-            <button class="button button-blue" data-open-planner>Bring a lab to your school <svg><use href="#icon-arrow-up" /></svg></button>
-            <a class="text-link" href="#programs">Explore the learning <svg><use href="#icon-arrow" /></svg></a>
+  <body class="home-page">
+    <!-- site:header -->
+    <main id="main" data-home>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid-pattern" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="pill hero-enter" style="--enter-delay: 0ms"><span class="status-dot"></span> A BIG LITTLE FUTURE STARTS HERE</p>
+            <h1 id="hero-title" class="hero-enter" style="--enter-delay: 80ms">Small hands.<br /><span class="hero-big-ideas">Big ideas.<svg viewBox="0 0 370 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16C100 3 250 0 366 10M32 22C165 10 268 10 341 17" /></svg></span><br /><span class="hero-last-line">Real possibilities.</span></h1>
+            <p class="hero-description hero-enter" style="--enter-delay: 160ms">A robot that moves. A light that listens. An idea that becomes real. Bring hands-on robotics, coding, and AI discovery to your school.</p>
+            <div class="hero-actions hero-enter" style="--enter-delay: 240ms"><a class="button button-lime hero-primary" href="/contact/#school-brief">Let's build your school's lab <span class="button-arrow"><svg class="icon"><use href="#i-up" /></svg></span></a><a class="hero-secondary" href="/labs/">Explore the possibilities <svg class="icon"><use href="#i-arrow" /></svg></a></div>
+            <ul class="hero-points hero-enter" style="--enter-delay: 320ms"><li><svg class="icon"><use href="#i-check" /></svg> Classes 3–8</li><li><svg class="icon"><use href="#i-check" /></svg> Real tools. Real discovery.</li><li><svg class="icon"><use href="#i-check" /></svg> Made for your school</li></ul>
           </div>
-          <div class="hero-footnote"><span class="mini-faces" aria-hidden="true"><span>✦</span><span>✳</span><span>↗</span></span><span>Made for little builders.<br /><strong>Designed for Classes 3–8.</strong></span></div>
-        </div>
-        <div class="hero-art">
-          <div class="art-label"><span class="status-dot"></span> THE NEXT BIG THING STARTS HERE</div>
-          <img class="robot-illustration" src="/lab-hero.svg" width="640" height="580" alt="A friendly blue and white robot on a workbench, surrounded by a lightbulb, code, and little inventions." fetchpriority="high" />
-          <div class="floating-note note-top"><svg><use href="#icon-spark" /></svg> A little curiosity.<br /><strong>A lot of possibility.</strong></div>
-          <div class="floating-note note-bottom"><span class="note-icon"><svg><use href="#icon-check" /></svg></span><span>Learning by doing.<br /><strong>Smiles included.</strong></span></div>
-          <span class="art-coordinate">WEBSTER LAB / IMAGINATION IN PROGRESS</span>
-        </div>
-        <div class="hero-bottom">
-          <span>LESS WATCHING. MORE <strong>WOW.</strong></span>
-          <a href="#the-webster-way" aria-label="Discover the Webster way"><span>Scroll to discover</span><svg><use href="#icon-arrow" /></svg></a>
-        </div>
-      </section>
-
-      <div class="discovery-strip" aria-label="Skills children develop">
-        <div class="container discovery-inner"><span>Curiosity, meet possibility.</span><span><svg><use href="#icon-spark" /></svg> ROBOTICS</span><span><svg><use href="#icon-spark" /></svg> CREATIVE CODING</span><span><svg><use href="#icon-spark" /></svg> HANDS-ON STEM</span><span><svg><use href="#icon-spark" /></svg> BIG LITTLE IDEAS</span></div>
-      </div>
-
-      <section class="section container webster-way" id="the-webster-way" aria-labelledby="way-title">
-        <div class="section-heading split-heading">
-          <div><p class="eyebrow">A DIFFERENT KIND OF CLASSROOM</p><h2 id="way-title">More than a lab.<br />A launchpad.</h2></div>
-          <p>Great learning doesn't stop at knowing the answer. It starts with asking a question, trying an idea, and finding the courage to try again.</p>
-        </div>
-        <div class="principles">
-          <article class="principle"><div class="principle-top"><span class="icon-tile tile-blue"><svg><use href="#icon-box" /></svg></span><span>01 / BUILD</span></div><h3>Hands busy. Minds buzzing.</h3><p>Real components, real experiments, and the kind of learning that doesn't feel like a lesson.</p></article>
-          <article class="principle"><div class="principle-top"><span class="icon-tile tile-dark"><svg><use href="#icon-bulb" /></svg></span><span>02 / DISCOVER</span></div><h3>A safe place for “what if?”</h3><p>No idea is too small. Children test, tinker, and turn happy little mistakes into big discoveries.</p></article>
-          <article class="principle"><div class="principle-top"><span class="icon-tile tile-light"><svg><use href="#icon-people" /></svg></span><span>03 / GROW</span></div><h3>Skills beyond the circuit.</h3><p>Every project is a chance to think creatively, solve problems, and build something better together.</p></article>
-        </div>
-      </section>
-
-      <section class="lab-section" id="our-labs" aria-labelledby="lab-title">
-        <div class="container lab-layout">
-          <div class="lab-visual">
-            <div class="lab-visual-heading"><span class="label-pill">THE WEBSTER LAB</span><span class="tiny-cross">+</span></div>
-            <div class="workbench">
-              <div class="bench-dot dot-one"></div><div class="bench-dot dot-two"></div>
-              <div class="code-window"><div class="window-bar"><i></i><i></i><i></i><span>my_first_robot</span></div><div class="code-content"><span class="code-comment">// a little code. a big adventure.</span><span><b>when</b> curiosity.starts():</span><span class="indent">robot.move(<em>"forward"</em>)</span><span class="indent">robot.say(<em>"Hello, world!"</em>)</span><span class="indent"><b>keep_exploring</b>() <i class="code-cursor"></i></span></div></div>
-              <div class="rover-card"><svg aria-hidden="true"><use href="#project-rover" /></svg><span>BUILT WITH A LITTLE TEAMWORK.</span></div>
-              <div class="component-sticker"><svg><use href="#icon-spark" /></svg><span>100%<br /><small>hands-on fun</small></span></div>
-              <span class="circuit-path path-one"></span><span class="circuit-path path-two"></span>
+          <div class="hero-visual hero-enter" style="--enter-delay: 160ms">
+            <div class="hero-scene">
+              <div class="scene-orbit orbit-outer" aria-hidden="true"></div><div class="scene-orbit orbit-inner" aria-hidden="true"></div>
+              <svg class="scene-circuit" viewBox="0 0 640 590" aria-hidden="true"><path class="circuit-base" d="M20 148h88l35-35h116M403 32v53l55 55h160M34 449h104l46 46h95M424 546h94v-92l73-73" /><path class="circuit-flow" d="M20 148h88l35-35h116M403 32v53l55 55h160M34 449h104l46 46h95M424 546h94v-92l73-73" /><g class="circuit-nodes"><circle cx="20" cy="148" r="4" /><circle cx="259" cy="113" r="4" /><circle cx="403" cy="32" r="4" /><circle cx="618" cy="140" r="4" /><circle cx="34" cy="449" r="4" /><circle cx="279" cy="495" r="4" /><circle cx="424" cy="546" r="4" /><circle cx="591" cy="381" r="4" /></g></svg>
+              <div class="scene-photo scene-parallax"><img src="/images/learning-concept.jpg" srcset="/images/learning-concept-small.jpg 720w, /images/learning-concept.jpg 1440w" sizes="(max-width: 760px) 100vw, 52vw" width="1440" height="960" alt="AI-generated concept of children and a teacher exploring a robotics project together." fetchpriority="high" /><span class="image-label">AI-GENERATED LEARNING CONCEPT</span></div>
+              <div class="scene-chip chip-robotics scene-float" aria-hidden="true"><span><svg class="icon"><use href="#i-bot" /></svg></span><div><small>A LITTLE INGENUITY</small><strong>Robotics, brought to life.</strong></div></div>
+              <div class="scene-chip chip-coding scene-float" aria-hidden="true"><svg class="icon"><use href="#i-code" /></svg><span>Think it. Code it.</span></div>
+              <div class="scene-terminal scene-float" aria-hidden="true"><div class="terminal-top"><span><i></i><i></i><i></i></span><small>my_first_discovery</small><svg class="icon"><use href="#i-spark" /></svg></div><div class="terminal-code"><span><b>when</b> curiosity.starts():</span><span class="code-indent">imagine(<em>"what if?"</em>)</span><span class="code-indent">build.something(<em>new</em>)<i class="terminal-cursor"></i></span></div><div class="terminal-bottom"><span class="terminal-dot"></span> READY TO EXPLORE <svg class="icon"><use href="#i-check" /></svg></div></div>
+              <div class="maker-stamp scene-float" aria-hidden="true"><svg class="icon"><use href="#i-bulb" /></svg><span>BUILT ON<br /><strong>CURIOSITY.</strong></span></div>
+              <span class="scene-coordinate" aria-hidden="true">WEBSTER LAB · IMAGINATION IN PROGRESS</span>
             </div>
-            <div class="lab-visual-footer"><span>IMAGINE. MAKE. REPEAT.</span><span>↗</span></div>
-          </div>
-          <div class="lab-copy"><p class="eyebrow">YOU BRING THE SPACE. WE BRING THE SPARK.</p><h2 id="lab-title">Everything a school needs.<br />All under one roof.</h2><p>From the first idea to the first robot that moves, we help you bring a world of discovery into your school.</p><ul class="lab-list"><li><span><svg><use href="#icon-check" /></svg></span><div><h3>A lab, made for your school</h3><p>Thoughtful layouts, age-appropriate kits, and tools for little hands.</p></div></li><li><span><svg><use href="#icon-check" /></svg></span><div><h3>A learning journey, not just equipment</h3><p>Structured projects that grow with children from Class 3 to Class 8.</p></div></li><li><span><svg><use href="#icon-check" /></svg></span><div><h3>Teachers who feel ready</h3><p>Practical training and lesson guidance to bring every session to life.</p></div></li><li><span><svg><use href="#icon-check" /></svg></span><div><h3>A partner beyond setup day</h3><p>Ongoing guidance to keep your lab learning, building, and growing.</p></div></li></ul><button class="text-link" data-open-planner>Let's imagine your lab <svg><use href="#icon-arrow-up" /></svg></button></div>
-        </div>
-      </section>
-
-      <section class="section container programs-section" id="programs" aria-labelledby="programs-title">
-        <div class="section-heading centered"><p class="eyebrow">SMALL STEPS. EXTRAORDINARY JOURNEYS.</p><h2 id="programs-title">Room to wonder.<br />A new way to learn.</h2><p>The right challenge, at the right age. A little more confidence with every creation.</p></div>
-        <div class="program-tabs" role="tablist" aria-label="Choose a class group">
-          <button id="tab-explorers" role="tab" aria-selected="true" aria-controls="program-panel" data-program="explorers"><span>Classes 3–4</span><small>The explorers</small><span class="tab-arrow">↗</span></button>
-          <button id="tab-makers" role="tab" aria-selected="false" aria-controls="program-panel" tabindex="-1" data-program="makers"><span>Classes 5–6</span><small>The makers</small><span class="tab-arrow">↗</span></button>
-          <button id="tab-innovators" role="tab" aria-selected="false" aria-controls="program-panel" tabindex="-1" data-program="innovators"><span>Classes 7–8</span><small>The innovators</small><span class="tab-arrow">↗</span></button>
-        </div>
-        <div id="program-panel" class="program-panel" role="tabpanel" aria-labelledby="tab-explorers" tabindex="0">
-          <p class="program-description" id="program-description">For first-time tinkerers. Playful projects that turn “how does it work?” into “I made it work!”</p>
-          <div class="project-grid">
-            <article class="project-card"><div class="project-image project-blue"><span class="project-label">A LITTLE SPARK</span><svg aria-hidden="true"><use href="#project-circuit" /></svg><span class="project-number">01</span></div><div class="project-copy"><span class="project-category">ELECTRONICS & DISCOVERY</span><h3>Make a lightbulb moment.</h3><p>Connect a simple circuit and discover the magic of making an LED glow.</p><span class="skill-tag">Curiosity meets circuits</span></div></article>
-            <article class="project-card"><div class="project-image project-gray"><span class="project-label">HELLO, LITTLE ROBOT</span><svg aria-hidden="true"><use href="#project-rover" /></svg><span class="project-number">02</span></div><div class="project-copy"><span class="project-category">BUILDING & ROBOTICS</span><h3>Meet your first robot.</h3><p>Build a friendly little rover and explore what makes wheels turn.</p><span class="skill-tag">Little builders, big smiles</span></div></article>
-            <article class="project-card"><div class="project-image project-light"><span class="project-label">IDEAS INTO ACTION</span><svg aria-hidden="true"><use href="#project-code" /></svg><span class="project-number">03</span></div><div class="project-copy"><span class="project-category">CODING & CREATIVITY</span><h3>Code a little adventure.</h3><p>Snap together visual coding blocks to bring a character's story to life.</p><span class="skill-tag">Think it. Code it. Try it.</span></div></article>
+            <p class="visual-caption"><span class="visual-line"></span> A vision for learning. AI concept—not a partner school.</p>
           </div>
         </div>
-        <div class="learning-note"><svg><use href="#icon-spark" /></svg><p>No experience needed. Just a curious mind and a willingness to try.</p></div>
+        <div class="container hero-bottom"><a class="discover-link" href="#offerings"><span class="scroll-orbit"><svg class="icon"><use href="#i-arrow" /></svg></span><span>A little look at what's possible</span></a><button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="false" aria-describedby="motion-description" hidden><span class="motion-indicator" aria-hidden="true"></span><span id="motion-label">Pause animations</span></button><span class="sr-only" id="motion-description">Pause decorative motion. All content and navigation remain available.</span></div>
+        <div class="subject-rail"><div class="container"><span><svg class="icon"><use href="#i-bot" /></svg> ROBOTICS</span><i aria-hidden="true"></i><span><svg class="icon"><use href="#i-code" /></svg> CREATIVE CODING</span><i aria-hidden="true"></i><span><svg class="icon"><use href="#i-bulb" /></svg> HANDS-ON STEM</span><i aria-hidden="true"></i><span><svg class="icon"><use href="#i-spark" /></svg> RESPONSIBLE AI</span></div></div>
       </section>
 
-      <section class="approach-section" id="our-approach" aria-labelledby="approach-title">
-        <div class="container"><div class="section-heading split-heading"><div><p class="eyebrow">FROM “WHAT IF” TO “WHAT'S NEXT”</p><h2 id="approach-title">Your lab journey.<br />Made simple.</h2></div><p>Setting up a robotics lab shouldn't feel like rocket science. We're with your school, one thoughtful step at a time.</p></div><div class="steps"><article><span class="step-number">01<svg><use href="#icon-arrow" /></svg></span><h3>Let's talk possibilities.</h3><p>We get to know your school, your space, and what you'd love your students to discover.</p></article><article><span class="step-number">02<svg><use href="#icon-arrow" /></svg></span><h3>Make room for ideas.</h3><p>Together, we plan and set up a lab that fits your students and your school's needs.</p></article><article><span class="step-number">03<svg><use href="#icon-arrow" /></svg></span><h3>Give teachers the spark.</h3><p>Hands-on training helps your educators feel ready to lead with confidence.</p></article><article><span class="step-number">04<svg><use href="#icon-spark" /></svg></span><h3>Let the discoveries begin.</h3><p>Bring on the building, the questions, and the “can we try that again?” moments.</p></article></div></div>
-      </section>
-
-      <section class="section container faq-section" id="faq" aria-labelledby="faq-title">
-        <div class="faq-intro"><p class="eyebrow">CURIOUS? GOOD.</p><h2 id="faq-title">A few things<br />you might wonder.</h2><p>Big decisions start with good questions.<br />Here are a few to get you going.</p><svg class="faq-spark" aria-hidden="true"><use href="#icon-spark" /></svg></div>
-        <div class="faq-list">
-          <details open><summary>Which classes are the labs designed for?<span></span></summary><p>Our learning journey is designed for Classes 3 to 8. Projects progress from simple circuits and visual coding to sensors, programmable robots, and introductory AI concepts, with guidance suited to each age group.</p></details>
-          <details><summary>Do students need any coding experience?<span></span></summary><p>Not at all. Students start with hands-on exploration and easy-to-use visual coding. Each stage builds on what they've learned, so beginners can find their feet before moving on to more complex challenges.</p></details>
-          <details><summary>What if our teachers are new to robotics?<span></span></summary><p>That's a great place to start. Teacher training and project guidance are part of our approach, helping educators get comfortable with the equipment and feel confident running a session.</p></details>
-          <details><summary>How much space does a school need?<span></span></summary><p>There isn't one standard layout. The plan depends on your available room, class sizes, and learning goals. We begin with those details and work toward a practical setup for your school.</p></details>
-          <details><summary>Can the lab be tailored to our budget?<span></span></summary><p>Yes. The equipment and scope can be planned around your school's priorities. Start by creating a lab brief below to outline your classes, expected group size, and available space.</p></details>
+      <section class="section container home-offerings" id="offerings" aria-labelledby="offerings-title">
+        <div class="section-heading home-section-heading" data-reveal><div><p class="eyebrow"><span class="eyebrow-line"></span> THE WEBSTER WAY</p><h2 id="offerings-title">Not just a lab.<br /><span>A whole new way to learn.</span></h2></div><p>The right space sparks an idea. The right learning helps it grow. The right support makes it part of your school.</p></div>
+        <div class="overview-grid">
+          <article class="overview-card offering-card" data-reveal style="--reveal-delay: 0ms"><div class="offering-art offering-photo"><img src="/images/lab-concept-small.jpg" width="720" height="480" loading="lazy" alt="AI-generated design concept for a school robotics lab." /><span class="offering-label">AI-GENERATED LAB CONCEPT</span><span class="offering-index">01</span></div><div class="offering-copy"><span class="offering-category">THE SPACE TO MAKE</span><h3>Big potential.<br />Meet your new lab.</h3><p>Robotics, STEM, or coding and AI exploration—planned around your space, classes, and priorities.</p><a class="text-link" href="/labs/">Find your lab format <span><svg class="icon"><use href="#i-up" /></svg></span></a></div></article>
+          <article class="overview-card offering-card" data-reveal style="--reveal-delay: 90ms"><div class="offering-art offering-code" aria-hidden="true"><span class="offering-index">02</span><div class="code-stack"><span><i></i> when curiosity starts</span><span>try an idea <svg class="icon"><use href="#i-spark" /></svg></span><span>make it work <svg class="icon"><use href="#i-check" /></svg></span></div><svg class="code-spark icon"><use href="#i-spark" /></svg><span class="art-caption">THINK IT. TRY IT. FIGURE IT OUT.</span></div><div class="offering-copy"><span class="offering-category">THE JOURNEY TO DISCOVER</span><h3>First sparks.<br />Lifelong possibilities.</h3><p>Age-appropriate activities that progress from first circuits to purposeful projects for Classes 3–8.</p><a class="text-link" href="/learning/">See learning & projects <span><svg class="icon"><use href="#i-up" /></svg></span></a></div></article>
+          <article class="overview-card offering-card" data-reveal style="--reveal-delay: 180ms"><div class="offering-art offering-mentor" aria-hidden="true"><span class="offering-index">03</span><div class="mentor-board"><div class="mentor-board-top"><span></span><span></span><span></span></div><svg viewBox="0 0 260 155"><rect x="57" y="13" width="146" height="83" rx="8" fill="#fff" stroke="#25584a" stroke-width="2.5" /><path d="m88 36-12 11 12 11m83-22 12 11-12 11m-31-27-13 36" fill="none" stroke="#075e50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M105 80h51" stroke="#abc487" stroke-width="5" stroke-linecap="round" /><circle cx="69" cy="112" r="13" fill="#bad19f" stroke="#25584a" stroke-width="2.5" /><path d="M43 149v-8a26 26 0 0 1 52 0v8" fill="#bad19f" stroke="#25584a" stroke-width="2.5" /><circle cx="130" cy="103" r="16" fill="#075e50" /><path d="M101 150v-13a29 29 0 0 1 58 0v13" fill="#075e50" /><circle cx="191" cy="112" r="13" fill="#f3d9a9" stroke="#25584a" stroke-width="2.5" /><path d="M165 149v-8a26 26 0 0 1 52 0v8" fill="#f3d9a9" stroke="#25584a" stroke-width="2.5" /></svg></div><span class="mentor-bubble">“Let's try it together.”</span></div><div class="offering-copy"><span class="offering-category">THE CONFIDENCE TO BEGIN</span><h3>Ready teachers.<br />Extraordinary little moments.</h3><p>Hands-on equipment introductions, starter activities, and practical help with planning a lab session.</p><a class="text-link" href="/teacher-support/">Discover teacher support <span><svg class="icon"><use href="#i-up" /></svg></span></a></div></article>
         </div>
       </section>
 
-      <section class="container final-cta" aria-labelledby="cta-title">
-        <div class="cta-orbit orbit-one" aria-hidden="true"></div><div class="cta-orbit orbit-two" aria-hidden="true"></div>
-        <svg class="cta-spark" aria-hidden="true"><use href="#icon-spark" /></svg>
-        <p class="eyebrow">THE FUTURE DOESN'T BUILD ITSELF.</p><h2 id="cta-title">Let's give it<br />some little hands.</h2><p>A corner of your school. A world of possibility.<br />Let's make something wonderful happen.</p><button class="button button-white" data-open-planner>Plan your school's lab <svg><use href="#icon-arrow-up" /></svg></button><span class="cta-footnote">Big dreams welcome. No robotics experience required.</span>
-      </section>
-      
-<section id="our-team" style="padding:80px 20px;background:#f4f8ff;color:#111827;">
-  <div style="max-width:1100px;margin:auto;">
-    <div style="text-align:center;margin-bottom:45px;">
-      <p style="color:#2563eb;font-weight:700;letter-spacing:2px;">THE PEOPLE BEHIND WEBSTER</p>
-      <h2 style="font-size:36px;margin:10px 0;">Meet Our Team</h2>
-      <p>Building the future of Robotics and Artificial Intelligence through education and innovation.</p>
-    </div>
+      <section class="section section-tint home-journey" id="learning-preview" aria-labelledby="preview-title"><div class="container home-learning"><div class="journey-intro" data-reveal><p class="eyebrow"><span class="eyebrow-line"></span> SMALL STEPS. GROWING POSSIBILITIES.</p><h2 id="preview-title">Every big idea<br />starts <span>somewhere.</span></h2><p>A little more confidence with every creation. A new challenge at every stage.</p><a class="text-link" href="/learning/">Explore the full journey <span class="journey-link-icon"><svg class="icon"><use href="#i-up" /></svg></span></a><div class="journey-sketch" aria-hidden="true"><svg class="journey-rover" viewBox="0 0 260 170"><use href="#project-rover" /></svg><svg class="sketch-trail" viewBox="0 0 220 65"><path d="M4 51c33-46 93-55 115-27s69 35 93-11m-17 1 17-1-2 17" /></svg><span>A LITTLE PROGRESS.<br /><strong>A LOT OF POSSIBILITY.</strong></span></div></div><ol class="pathway-preview"><li data-reveal style="--reveal-delay: 0ms"><span class="pathway-grade">3–4<small>CLASSES</small></span><div><span class="pathway-step">01 / THE FIRST SPARK</span><h3>Explore.</h3><p>Simple circuits, patterns, and playful first builds.</p></div><svg class="pathway-icon icon" aria-hidden="true"><use href="#i-bulb" /></svg></li><li data-reveal style="--reveal-delay: 100ms"><span class="pathway-grade">5–6<small>CLASSES</small></span><div><span class="pathway-step">02 / CONNECT THE DOTS</span><h3>Make.</h3><p>Sensors, robots, and creative coding challenges.</p></div><svg class="pathway-icon icon" aria-hidden="true"><use href="#i-box" /></svg></li><li data-reveal style="--reveal-delay: 200ms"><span class="pathway-grade">7–8<small>CLASSES</small></span><div><span class="pathway-step">03 / A WORLD TO BUILD</span><h3>Innovate.</h3><p>Purposeful prototypes and introductory AI concepts.</p></div><svg class="pathway-icon icon" aria-hidden="true"><use href="#i-spark" /></svg></li></ol></div></section>
 
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;">
-
-      <div style="background:white;padding:28px;border-radius:16px;border:1px solid #dbeafe;">
-        <h3>Shivesh Chaubey</h3>
-        <p style="color:#2563eb;font-weight:700;">Founder</p>
-        <p>B.Tech Graduate in Computer Science Engineering.</p>
-      </div>
-
-      <div style="background:white;padding:28px;border-radius:16px;border:1px solid #dbeafe;">
-        <h3>Rajvir Patel</h3>
-        <p style="color:#2563eb;font-weight:700;">Founder</p>
-        <p>B.Tech Graduate in Computer Science Engineering.</p>
-      </div>
-
-      <div style="background:white;padding:28px;border-radius:16px;border:1px solid #dbeafe;">
-        <h3>Suraj Maurya</h3>
-        <p style="color:#2563eb;font-weight:700;">Co-Founder</p>
-        <p>Part of the founding team at Webster Robotics & AI.</p>
-      </div>
-
-      <div style="background:white;padding:28px;border-radius:16px;border:1px solid #dbeafe;">
-        <h3>Angad Dubey</h3>
-        <p style="color:#2563eb;font-weight:700;">Book Author</p>
-        <p>NIT Jamshedpur Graduate</p>
-        <p>5 years of experience working at Microsoft.</p>
-        <p>10 years of overall software engineering experience.</p>
-      </div>
-
-    </div>
-
-    <div style="margin-top:40px;text-align:center;background:#111827;color:white;padding:30px;border-radius:16px;">
-      <h2>Connect with Webster</h2>
-      <p>Contact our team:</p>
-      <p><a href="tel:6387602828" style="color:#93c5fd;">6387602828</a></p>
-      <p><a href="tel:8881707285" style="color:#93c5fd;">8881707285</a></p>
-      <p>Website: <a href="https://websterai.in" style="color:#93c5fd;">websterai.in</a></p>
-    </div>
-  </div>
-</section>
-
+      <section class="closing-banner home-closing"><div class="closing-orbits" aria-hidden="true"><span></span><span></span><span></span></div><div class="container"><div data-reveal><p class="eyebrow">YOUR SCHOOL'S NEXT CHAPTER STARTS HERE.</p><h2>The next big idea<br />could start <span>at your school.</span></h2><p>Let's make room for it.</p></div><a class="button button-green" href="/contact/#school-brief" data-reveal style="--reveal-delay: 120ms">Start the conversation <span class="button-arrow"><svg class="icon"><use href="#i-up" /></svg></span></a></div></section>
     </main>
-
-    <footer class="site-footer container"><div class="footer-top"><a class="brand" href="#" aria-label="Webster Robotics and AI home"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span class="brand-word">webster<span class="brand-dot">.</span><small>ROBOTICS & AI</small></span></a><p>For the thinkers. The tinkerers.<br />The “let me try one more time” kids.</p><a class="text-link" href="#main">Back to the big ideas <svg><use href="#icon-arrow-up" /></svg></a></div><div class="footer-bottom"><span>© <span id="year">2026</span> Webster Robotics & AI. Made for a brighter tomorrow.</span><span>Small sparks. Lifelong learners. <svg><use href="#icon-spark" /></svg></span></div></footer>
-
-    <dialog class="planner-dialog" id="lab-planner" aria-labelledby="planner-title" aria-describedby="planner-intro">
-      <button class="dialog-close" type="button" aria-label="Close lab planner">×</button>
-      <div id="planner-form-view"><p class="eyebrow">A LITTLE PLAN. A BIG FIRST STEP.</p><h2 id="planner-title">Imagine your<br />school's lab.</h2><p id="planner-intro">Create a simple lab brief to share with your school team. No sign-up, just possibilities.</p><form id="planner-form"><label>School name<input name="school" autocomplete="organization" placeholder="Your school's name" required maxlength="120" /></label><div class="form-row"><label>Classes to include<select name="classes" required><option value="" disabled selected>Select classes</option><option>Classes 3–4</option><option>Classes 5–6</option><option>Classes 7–8</option><option>All classes (3–8)</option></select></label><label>Students per session<input name="students" type="number" min="1" max="200" step="1" placeholder="e.g. 25" required /></label></div><label>Space available<select name="space" required><option value="" disabled selected>Select your space</option><option>A dedicated classroom</option><option>A shared activity room</option><option>Still exploring the options</option></select></label><label>What would you love to build? <span class="optional">(optional)</span><textarea name="goals" rows="3" maxlength="1000" placeholder="Tell us about your school's big little ideas…"></textarea></label><button class="button button-blue" type="submit">Download my lab brief <svg><use href="#icon-arrow" /></svg></button><p class="form-note">Your brief downloads to your device. No information is stored or sent, and this does not submit an enquiry.</p></form></div>
-      <div id="planner-success" class="planner-success" hidden><span class="success-icon"><svg><use href="#icon-check" /></svg></span><p class="eyebrow">FIRST STEP? TAKEN.</p><h2>Your big ideas,<br />all in one place.</h2><p role="status" id="planner-status"></p><p>Share your downloaded brief with your school team to start the conversation. No enquiry has been sent.</p><button class="button button-blue" type="button" id="plan-another">Create another brief <svg><use href="#icon-arrow" /></svg></button></div>
-    </dialog>
+    <!-- site:footer -->
   </body>
 </html>
